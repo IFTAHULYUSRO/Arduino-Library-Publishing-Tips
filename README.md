@@ -10,16 +10,7 @@ Contoh nyata:
 ## 🧭 1. Siapkan Struktur Repositori yang Benar
 Pastikan struktur folder library kamu sesuai dengan standar Arduino agar bisa terbaca otomatis oleh Library Manager.
 
-YourLibrary/
-├── examples/
-│ └── ExampleCode.ino
-├── src/
-│ ├── YourLibrary.cpp
-│ └── YourLibrary.h
-├── library.properties
-├── README.md
-└── LICENSE
-
+![Struktur folder library](img/lib.png)
 
 ### Catatan:
 - Folder utama tidak boleh mengandung spasi.  
